@@ -1,0 +1,14 @@
+class Bank:
+    __balance = 1000
+    def __init__(self):
+        self.__balance
+
+    def check_balance(self):
+        print(self.__balance)
+
+    def deposite(self,deposit):
+        self.__balance += deposit
+        print(self.__balance)
+b = Bank()
+b.deposite(-169)
+b.__balance =4
