@@ -1,0 +1,17 @@
+from abc import ABC,abstractmethod
+
+class ATM(ABC):
+    @abstractmethod
+    def withdraw(self):
+        pass
+class SBI(ATM):
+    def withdraw(self):
+        print("SBI:the account was successfully loged. thanyou for using SBI.")
+class HDFC(ATM):
+    def withdraw(self):
+        print("HDFC:the account was successfully loged. thankyou for using HDFC.")
+s = SBI()
+h = HDFC()
+s.withdraw()
+h.withdraw()
+
