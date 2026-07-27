@@ -1,0 +1,33 @@
+class volunteer1:
+    def volunteer1(self):
+        print("volunteer1 is working")
+class volunteer2:
+    def volunteer2(self):
+        print("volunteer2 is working")
+class Players1(volunteer1):
+    def team1(self):
+        super().volunteer1()
+        print("team1 is setted")
+class Players2(volunteer2):
+    def team2(self):
+        print("team2 is all set")
+class Match_is_going(Players1,volunteer1,Players2,volunteer2):
+    def match_is_going_perfect(self):
+        print("The match is going Perfect")
+        volunteer1().volunteer1()
+        Players1().team1()
+        volunteer2().volunteer2()
+        Players2().team2()
+        
+        
+def p1():
+    p1 = Players1().team1()
+def p2():
+    p2 = Players2().team2()
+def v1():
+    v1 = volunteer1().volunteer1()
+def v2():
+    v2 = volunteer2().volunteer2()
+p1()
+
+

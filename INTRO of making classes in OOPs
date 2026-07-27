@@ -1,0 +1,19 @@
+class Car:
+    name = "Abhi"
+    def __init__(self,car_name,max_speed):
+        self.car_name = car_name
+        self.max_speed = max_speed
+    def information(self):
+        print("|-----------------------------|")
+        print("|         CAR DETAILS         |")
+        print("|-----------------------------|")
+        print("| Car Owner:",self.name,"     |")
+        print("|-----------------------------|")
+        print("| Car Name",self.car_name,"   |")
+        print("|-----------------------------|")
+        print("| Max Speed",self.max_speed," |")
+        print("|-----------------------------|")
+        
+
+m1 = Car("ROLLS_ROYCE","210KMPH")
+m1.information()
